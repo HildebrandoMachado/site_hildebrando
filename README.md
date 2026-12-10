@@ -10,7 +10,7 @@ Site institucional estático (HTML + CSS, sem build e sem dependências).
 | `style.css` | Estilos (responsivo, tema claro/escuro automático) |
 | `404.html` | Página de erro usada automaticamente pelo GitHub Pages |
 | `CNAME` | Domínio próprio para o GitHub Pages |
-| `favicon.svg` | Ícone do site |
+| `favicon.png` | Ícone da aba do navegador: miniatura 64×64 px do rosto, recortada da `foto.jpg` |
 | `robots.txt` / `sitemap.xml` | Indexação em buscadores |
 | `_config.yml` | Exclui `CLAUDE.md` e `README.md` do site publicado |
 
